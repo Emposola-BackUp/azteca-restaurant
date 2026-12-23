@@ -1,0 +1,139 @@
+/* Azteca Restaurant — warm, bold first-website concept
+   Bricolage Grotesque + Inter · warm cream, deep charcoal, terracotta/paprika, marigold */
+:root{
+  --bg:#FBF3E4; --cream-2:#F3E6CC; --ink:#211D19; --ink-2:#5C5348;
+  --terra:#B3402A; --terra-dark:#8F3120; --marigold:#E9A820; --marigold-soft:#F6C453;
+  --line:#E0D0AF; --white:#FFFDF8;
+  --disp:"Bricolage Grotesque",system-ui,sans-serif; --sans:"Inter",system-ui,sans-serif;
+  --radius:18px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.65;overflow-x:hidden;font-size:16px}
+img{max-width:100%;display:block}
+a{color:var(--terra)}
+h1,h2,h3{font-family:var(--disp);line-height:1.08;letter-spacing:-.01em}
+.kicker{font-size:.78rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--terra);margin-bottom:1rem}
+.kicker.light{color:var(--marigold-soft)}
+
+.demo-note{background:var(--ink);color:var(--cream-2);text-align:center;font-size:.8rem;padding:.5rem 1rem}
+
+.site-header{position:sticky;top:0;z-index:50;background:rgba(251,243,228,.95);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 5vw;border-bottom:2px solid var(--ink)}
+.brand{display:flex;align-items:center;gap:.75rem;text-decoration:none;color:var(--ink)}
+.brand-mark{font-family:var(--disp);font-weight:800;font-size:1.2rem;background:var(--terra);color:var(--white);width:48px;height:48px;display:grid;place-items:center;border-radius:50%;border:2px solid var(--ink)}
+.brand-text{font-family:var(--disp);font-weight:800;font-size:1.25rem;line-height:1.1}
+.brand-text em{font-style:normal;color:var(--terra)}
+.mainnav{display:flex;align-items:center;gap:1.5rem}
+.mainnav a{text-decoration:none;color:var(--ink);font-weight:500;font-size:.95rem;padding:.5rem 0}
+.mainnav a:hover{color:var(--terra)}
+.mainnav .nav-cta{background:var(--terra);color:var(--white);padding:.7rem 1.2rem;border-radius:999px;font-weight:600;min-height:44px;display:inline-flex;align-items:center}
+.mainnav .nav-cta:hover{background:var(--terra-dark)}
+.nav-toggle{display:none;background:none;border:1px solid var(--line);border-radius:12px;width:48px;height:48px;cursor:pointer;padding:12px}
+.nav-toggle span{display:block;height:2px;background:var(--ink);margin:5px 0}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:4vw;padding:4.5rem 5vw 4rem;align-items:center;max-width:1440px;margin:0 auto}
+.hero h1{font-size:clamp(2.7rem,5.6vw,4.4rem);font-weight:800;margin-bottom:1.2rem}
+.hero h1 span{color:var(--terra);text-decoration:underline;text-decoration-color:var(--marigold);text-decoration-thickness:.09em;text-underline-offset:.14em}
+.hero-sub{font-size:1.12rem;color:var(--ink-2);max-width:33rem;margin-bottom:1.8rem}
+.hero-actions{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:1.1rem}
+.hero-note{font-size:.92rem;color:var(--ink-2);border-left:3px solid var(--marigold);padding-left:.9rem;max-width:30rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:.85rem 1.7rem;font-weight:600;text-decoration:none;font-size:1rem;border-radius:999px;border:2px solid transparent;cursor:pointer;transition:background .2s,color .2s;font-family:var(--sans)}
+.btn-primary{background:var(--terra);color:var(--white)}
+.btn-primary:hover{background:var(--terra-dark)}
+.btn-ghost{border-color:var(--ink);color:var(--ink);background:transparent}
+.btn-ghost:hover{background:var(--ink);color:var(--bg)}
+.btn-wide{width:100%}
+.hero-media{position:relative}
+.hero-media img{width:100%;height:540px;object-fit:cover;border-radius:26px;border:2px solid var(--ink)}
+.hero-media figcaption{position:absolute;left:1rem;bottom:1rem;background:rgba(33,29,25,.88);color:var(--cream-2);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;padding:.55rem .95rem;border-radius:999px}
+
+/* sections */
+.section{padding:4.6rem 5vw;max-width:1440px;margin:0 auto}
+.section-head{max-width:44rem;margin-bottom:2.8rem}
+.section-head h2{font-size:clamp(2rem,3.8vw,3rem);font-weight:800;margin-bottom:.9rem}
+.section-sub{color:var(--ink-2);font-size:1.07rem}
+
+/* today — the cost of no website */
+.today{background:var(--ink);color:var(--cream-2);max-width:none;padding-left:5vw;padding-right:5vw}
+.today .section-head,.today .cost-grid{max-width:1344px;margin-left:auto;margin-right:auto}
+.today .section-head h2{color:var(--white)}
+.today .section-sub{color:#CBBFA5}
+.today .kicker{color:var(--marigold-soft)}
+.cost-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.cost{border:1px solid #4A4238;border-top:4px solid var(--terra);border-radius:var(--radius);padding:1.7rem 1.5rem;background:#2A251F}
+.cost-num{font-family:var(--disp);font-weight:800;color:var(--marigold);font-size:.95rem}
+.cost h3{color:var(--white);font-size:1.25rem;margin:.6rem 0 .5rem}
+.cost p{color:#CBBFA5;font-size:.97rem}
+
+/* gives */
+.gives{display:grid;grid-template-columns:1.05fr .95fr;gap:4vw;align-items:center}
+.gives-copy h2{font-size:clamp(2rem,3.8vw,3rem);font-weight:800;margin-bottom:1.6rem}
+.give-list{display:flex;flex-direction:column;gap:1.4rem;margin-bottom:1.8rem}
+.give h3{font-size:1.22rem;margin-bottom:.35rem}
+.give h3::before{content:"— ";color:var(--terra)}
+.give p{color:var(--ink-2)}
+.gives-media{position:relative}
+.gives-media img{width:100%;height:480px;object-fit:cover;border-radius:26px;border:2px solid var(--ink)}
+.gives-media figcaption{position:absolute;left:1rem;bottom:1rem;background:rgba(33,29,25,.88);color:var(--cream-2);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;padding:.55rem .95rem;border-radius:999px}
+
+/* gallery */
+.gallery{background:var(--cream-2);max-width:none;padding-left:5vw;padding-right:5vw}
+.gallery .section-head,.gallery .gallery-strip{max-width:1344px;margin-left:auto;margin-right:auto}
+.gallery-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.shot{position:relative}
+.shot img{width:100%;height:300px;object-fit:cover;border-radius:var(--radius);border:2px solid var(--ink)}
+.shot figcaption{position:absolute;left:.7rem;bottom:.7rem;background:rgba(33,29,25,.88);color:var(--cream-2);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;padding:.45rem .8rem;border-radius:999px}
+
+/* booking */
+.booking-panel{background:linear-gradient(140deg,var(--terra-dark),var(--terra));color:#FBEEDD;display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:3.4rem;border-radius:26px;border:2px solid var(--ink)}
+.booking-copy h2{color:var(--white);font-size:clamp(2rem,3.6vw,2.9rem);font-weight:800;margin-bottom:1rem}
+.booking-copy p{color:#F3D9C8;margin-bottom:1.6rem}
+.booking-contacts{list-style:none}
+.booking-contacts li{padding:.7rem 0;border-bottom:1px solid rgba(255,255,255,.25);display:flex;gap:1.2rem;align-items:baseline}
+.booking-contacts span{min-width:4.4rem;font-size:.75rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--marigold-soft)}
+.booking-contacts a{color:var(--white);text-decoration:none;font-weight:600}
+.request-form{display:flex;flex-direction:column;gap:1rem}
+.request-form label{display:flex;flex-direction:column;gap:.4rem;font-size:.9rem;font-weight:600;color:#FBEEDD}
+.request-form .optional{font-weight:400;color:#EFC9B4}
+.request-form input,.request-form select,.request-form textarea{font-family:var(--sans);font-size:16px;padding:.8rem .95rem;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.12);color:var(--white);border-radius:12px;min-height:48px}
+.request-form select option{color:var(--ink)}
+.request-form textarea{min-height:auto}
+.request-form input::placeholder,.request-form textarea::placeholder{color:#EFC9B4}
+.request-form .btn-primary{background:var(--marigold);color:var(--ink)}
+.request-form .btn-primary:hover{background:var(--marigold-soft)}
+.form-note{font-size:.82rem;color:#F3D9C8}
+.form-success{background:rgba(255,255,255,.15);color:var(--white);padding:.9rem 1rem;font-size:.92rem;border-radius:12px;border-left:3px solid var(--marigold)}
+
+/* footer */
+.site-footer{border-top:2px solid var(--ink);padding:2rem 5vw;text-align:center;color:var(--ink-2);font-size:.9rem}
+.site-footer a{font-weight:600;text-decoration:none}
+.footer-note{font-size:.8rem;margin-top:.4rem}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* responsive */
+@media(max-width:1024px){
+  .cost-grid{grid-template-columns:1fr}
+  .gallery-strip{grid-template-columns:repeat(2,1fr)}
+  .hero{grid-template-columns:1fr;padding-top:3.2rem}
+  .hero-media img{height:400px}
+  .gives{grid-template-columns:1fr}
+  .gives-media img{height:360px}
+}
+@media(max-width:820px){
+  .mainnav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);flex-direction:column;align-items:stretch;padding:1rem 5vw 1.4rem;border-bottom:2px solid var(--ink);gap:.2rem}
+  .mainnav.open{display:flex}
+  .mainnav a{min-height:48px;display:flex;align-items:center}
+  .nav-toggle{display:block}
+  .site-header{position:relative}
+  .booking-panel{grid-template-columns:1fr;padding:2.2rem 1.4rem}
+  .section{padding:3.4rem 5vw}
+}
+@media(max-width:560px){
+  .gallery-strip{grid-template-columns:1fr}
+  .hero-media img{height:320px}
+  .shot img{height:260px}
+}
